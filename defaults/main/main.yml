@@ -74,11 +74,11 @@ paperless_ngx_flg_migrate: true
 #
 # Submit an issue if future versions break role deployment.
 #
-# Default: 'v3.6.1'.
+# Default: 'v3.6.2'.
 #
 # Reference:
 # * https://github.com/paperless-ngx/paperless-ngx/releases
-paperless_ngx_srv_version: 'v3.6.1'
+paperless_ngx_srv_version: 'v3.6.2'
 
 # Github access token (paperless, jbig2enc).
 #
